@@ -2,6 +2,8 @@
 
 A terminal timer with giant ASCII block digits, supporting countdown and count-up modes.
 
+![Timer screenshot](pics/timer.png)
+
 ## Usage
 
 ```bash
